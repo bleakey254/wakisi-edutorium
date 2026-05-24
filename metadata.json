@@ -1,0 +1,6 @@
+{
+  "name": "Editorial Collective",
+  "description": "A beautifully crafted minimalist editorial publication featuring articles on negative space, brutalism, and texture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
